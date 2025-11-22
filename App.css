@@ -1,0 +1,53 @@
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.main-content {
+  display: flex;
+  gap: 30px;
+}
+
+.sidebar {
+  flex: 1;
+}
+
+.details {
+  flex: 2;
+}
+
+.episode-list {
+  list-style: none;
+  padding: 0;
+}
+
+.episode-list li {
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.episode-list li:hover {
+  background-color: #f0f0f0;
+}
+
+.episode-list li.selected {
+  font-weight: bold;
+  color: #007bff;
+}
+
+.episode-details h2 {
+  margin-top: 0;
+}
+
+.message {
+  font-style: italic;
+  color: #555;
+}
